@@ -26,7 +26,10 @@ def withdraw(amount) :
 
 total = 50 #Global variable
 
-#enter syntax here
+def sum(number_list):
+    global total
+    for num in number_list:
+        total += int(num)
 
 numbers = ["10", "20","30"]
 
@@ -34,4 +37,5 @@ numbers = ["10", "20","30"]
 # Print global variable total
 # The result should be 110
 
-#enter syntax here
+sum(numbers)
+print(total)
